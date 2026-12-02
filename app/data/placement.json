@@ -1,0 +1,32 @@
+{
+  "A1": [
+    {"prompt": "I ___ from Brazil.", "options": ["is", "am", "are"], "answer": 1},
+    {"prompt": "My brother ___ football on Sundays.", "options": ["play", "playing", "plays"], "answer": 2},
+    {"prompt": "There ___ two apples on the table.", "options": ["are", "is", "be"], "answer": 0}
+  ],
+  "A2": [
+    {"prompt": "Yesterday we ___ to the cinema.", "options": ["go", "went", "have gone"], "answer": 1},
+    {"prompt": "My new apartment is ___ than my old one.", "options": ["more small", "smallest", "smaller"], "answer": 2},
+    {"prompt": "Could I have ___ water, please?", "options": ["some", "many", "a few"], "answer": 0}
+  ],
+  "B1": [
+    {"prompt": "I ___ this phone since 2020, and I still use it.", "options": ["owned", "have owned", "will own"], "answer": 1},
+    {"prompt": "If it rains tomorrow, we ___ the picnic indoors.", "options": ["had", "would have had", "will have"], "answer": 2},
+    {"prompt": "The parcel must ___ before Friday.", "options": ["be delivered", "have deliver", "be delivering"], "answer": 0}
+  ],
+  "B2": [
+    {"prompt": "By the time I reached the station, the train ___ ten minutes earlier.", "options": ["has left", "would leave", "had left"], "answer": 2},
+    {"prompt": "He was asleep at home. He ___ the alarm going off at work.", "options": ["can't have heard", "must have heard", "should be hearing"], "answer": 0},
+    {"prompt": "I wish I ___ your advice. Now it's too late to fix the mistake.", "options": ["have taken", "had taken", "take"], "answer": 1}
+  ],
+  "C1": [
+    {"prompt": "Not until the files were checked ___ the scale of the problem.", "options": ["we understood", "we did understand", "did we understand"], "answer": 2},
+    {"prompt": "___ for your timely call, I'd still be waiting at the wrong station.", "options": ["Were it not", "If it weren't been", "Unless it was"], "answer": 0},
+    {"prompt": "The report describes a decline in sales, ___ a modest rise in profits.", "options": ["whereas with", "albeit with", "despite of"], "answer": 1}
+  ],
+  "C2": [
+    {"prompt": "The minister's remarks were intended to ___ concerns about the reform, but had the opposite effect.", "options": ["allay", "elicit", "amplify"], "answer": 0},
+    {"prompt": "The evidence is ___: it points towards that conclusion without proving it.", "options": ["incontrovertible", "incongruous", "suggestive"], "answer": 2},
+    {"prompt": "Which option best preserves the irony of “He is nothing if not punctual” after he arrives an hour late?", "options": ["He values punctuality above all else.", "So much for his famous punctuality.", "Punctuality is his one redeeming quality."], "answer": 1}
+  ]
+}
